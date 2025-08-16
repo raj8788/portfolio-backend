@@ -1,0 +1,123 @@
+{
+  "profile": {
+    "name": "Rajkumar R",
+    "title": "Full-Stack Developer (MEAN/MERN)",
+    "summary": "Full-stack developer with 3.7 years of experience building responsive UIs and APIs. Strong in React, Angular, Node, Express, and Tailwind.",
+    "location": "Chennai, India",
+    "email": "rajkumar1996r@gmail.com",
+    "phone": "+91 99526 00686",
+    "resume_url": "",
+    "socials": [
+      {
+        "name": "LinkedIn",
+        "url": "https://www.linkedin.com/in/rajkumarramu/"
+      },
+      {
+        "name": "GitHub",
+        "url": "#"
+      }
+    ]
+  },
+  "skills": [
+    "React.js",
+    "Angular (10-18)",
+    "Next.js",
+    "Node.js",
+    "Express.js",
+    "JavaScript",
+    "TypeScript",
+    "HTML",
+    "CSS",
+    "Tailwind CSS",
+    "Redux",
+    "NgRx",
+    "RxJS",
+    "MongoDB",
+    "MySQL",
+    "SQL Server"
+  ],
+  "experience": [
+    {
+      "company": "Tibura Solutions India Pvt Ltd (Client: WeNxt Pvt Ltd)",
+      "role": "Software Engineer",
+      "location": "Chennai",
+      "from": "Nov 2024",
+      "to": "Present",
+      "highlights": [
+        "Built and enhanced Reinsurance & Treaty modules for Phoenix project.",
+        "Implemented complex forms, dashboards, and reports using Angular and Tailwind.",
+        "Worked on Treaty Allocation, Master Module, and Policy Risk screens."
+      ]
+    },
+    {
+      "company": "ScopeThinkers Pvt Ltd",
+      "role": "Associate Software Engineer",
+      "location": "Chennai",
+      "from": "May 2022",
+      "to": "Oct 2024",
+      "highlights": [
+        "End-to-end development and delivery, code reviews, and mentoring.",
+        "Release planning, technical design, and team collaboration.",
+        "Hands-on mobile app development."
+      ]
+    },
+    {
+      "company": "Upturn Pvt Ltd",
+      "role": "Intern",
+      "location": "Chennai",
+      "from": "Sep 2021",
+      "to": "Apr 2022",
+      "highlights": [
+        "Built web apps with React, Angular, and Node for seamless UX.",
+        "Designed REST APIs and integrated them with frontend frameworks."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Phoenix (Insurance/Reinsurance)",
+      "description": "Insurance management system handling reinsurance contracts and treaty agreements.",
+      "tech": [
+        "Angular",
+        "RxJS",
+        "NgRx",
+        "Tailwind"
+      ],
+      "modules": [
+        "Reinsurance",
+        "Treaty",
+        "Treaty Allocation",
+        "Master",
+        "Policy Risk"
+      ]
+    },
+    {
+      "name": "Flixgo",
+      "description": "Earning website via watching YouTube trailers; includes leaderboard, tutorials, boosters, and summary.",
+      "tech": [
+        "React.js",
+        "Angular",
+        "Redux",
+        "RxJS",
+        "Node.js"
+      ]
+    },
+    {
+      "name": "Crizal",
+      "description": "Earning website via watching videos; includes referral, representatives, promo tools, and earnings reports.",
+      "tech": [
+        "React.js",
+        "Angular",
+        "Redux",
+        "RxJS",
+        "Node.js"
+      ]
+    }
+  ],
+  "contact": {
+    "email": "rajkumar1996r@gmail.com",
+    "phone": "+91 99526 00686",
+    "city": "Chennai, India",
+    "availability": "Open to full-time opportunities"
+  }
+}
